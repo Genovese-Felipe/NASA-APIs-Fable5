@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="560" font-family="sans-serif">
+<rect width="1280" height="560" fill="#0b1020"/>
+<text x="40" y="50" fill="#8fd3ff" font-size="26" font-weight="700">Browser Eclipse Lab — process (10 steps)</text>
+<g font-size="17" fill="#eef3ff">
+<g id="r1">
+<rect x="40" y="90" width="220" height="90" rx="12" fill="#1b2a4a"/><text x="55" y="125">1 Ground truth</text><text x="55" y="152" fill="#9fb0d0" font-size="14">NASA catalog → JSON</text>
+<rect x="290" y="90" width="220" height="90" rx="12" fill="#1b2a4a"/><text x="305" y="125">2 Lunar theory</text><text x="305" y="152" fill="#9fb0d0" font-size="14">ELP-2000/82 + ΔT</text>
+<rect x="540" y="90" width="220" height="90" rx="12" fill="#1b2a4a"/><text x="555" y="125">3 Sun + frames</text><text x="555" y="152" fill="#9fb0d0" font-size="14">EMB−μ·Moon, precession</text>
+<rect x="790" y="90" width="220" height="90" rx="12" fill="#1b2a4a"/><text x="805" y="125">4 Eclipse search</text><text x="805" y="152" fill="#9fb0d0" font-size="14">syzygy ±0.9 d, gamma</text>
+<rect x="1040" y="90" width="200" height="90" rx="12" fill="#1b2a4a"/><text x="1055" y="125">5 Geometry</text><text x="1055" y="152" fill="#9fb0d0" font-size="14">WGS-84, L1/L2, k</text>
+</g>
+<rect x="40" y="250" width="220" height="90" rx="12" fill="#3a2a12"/><text x="55" y="285">6 Validate</text><text x="55" y="312" fill="#d9c49f" font-size="14">unit tests vs NASA</text>
+<rect x="290" y="250" width="220" height="90" rx="12" fill="#1b2a4a"/><text x="305" y="285">7 Map lab UI</text><text x="305" y="312" fill="#9fb0d0" font-size="14">Natural Earth canvas</text>
+<rect x="540" y="250" width="220" height="90" rx="12" fill="#1b2a4a"/><text x="555" y="285">8 3D link</text><text x="555" y="312" fill="#9fb0d0" font-size="14">jumpTo + shadow rays</text>
+<rect x="790" y="250" width="220" height="90" rx="12" fill="#3a2a12"/><text x="805" y="285">9 Adversarial review</text><text x="805" y="312" fill="#d9c49f" font-size="14">3 reviewers, fix, retest</text>
+<rect x="1040" y="250" width="200" height="90" rx="12" fill="#123a24"/><text x="1055" y="285">10 Ship</text><text x="1055" y="312" fill="#9fdcb5" font-size="14">e2e, PR, artifact, video</text>
+</g>
+<g stroke="#ffc46b" stroke-width="3" fill="none"><path d="M260 135h30M510 135h30M760 135h30M1010 135h30M1140 180v30H150v40M260 295h30M510 295h30M760 295h30M1010 295h30"/></g>
+<text x="40" y="410" fill="#c7d2ea" font-size="18">Loop rule: any step that changes numbers → rerun step 6. Any UI change → rerun e2e (step 10).</text>
+<text x="40" y="445" fill="#c7d2ea" font-size="18">Achieved: 24/24 eclipses 2026–2030; time ≤53 s, gamma ≤0.001, magnitude ≤0.002, duration ≤1 s, place ≤0.5°.</text>
+</svg>
